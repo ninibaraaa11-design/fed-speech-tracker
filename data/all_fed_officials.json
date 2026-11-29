@@ -255,6 +255,60 @@
     "reviewedAt": "2026-11-24"
   },
   {
+    "date": "2026-11-15",
+    "speaker": "Jeff Schmid",
+    "title": "The Economic Outlook, Monetary Policy and Payments",
+    "url": "https://www.kansascityfed.org/speeches/the-economic-outlook-monetary-policy-and-payments/",
+    "source": "Kansas City Fed",
+    "kind": "官方演讲页面",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [
+      {
+        "topic": "通胀",
+        "quote": "And as Chairman Kevin Warsh said at the Kansas City Fed’s Jackon Hole Economic Symposium in August, the Fed has some work to do on inflation, and, unfortunately, our work has only gotten harder since then."
+      },
+      {
+        "topic": "就业/劳动力",
+        "quote": "But first I will start with one factor not currently contributing to inflation: the labor market."
+      },
+      {
+        "topic": "利率",
+        "quote": "The AI buildout is often central to this narrative, with the argument that AI investment will continue apace even if confronted with higher interest rates."
+      },
+      {
+        "topic": "支付",
+        "quote": "This morning I'll discuss the credit union landscape, the economy, and then the importance of how money moves and what instant payments could mean for your members."
+      }
+    ],
+    "summary": "通胀；就业/劳动力；利率；支付（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-11-29"
+  },
+  {
+    "date": "2026-11-15",
+    "speaker": "Jeff Schmid",
+    "title": "Jeffrey Schmid",
+    "url": "https://www.kansascityfed.org/senior-leadership/president/",
+    "source": "Kansas City Fed",
+    "kind": "官方演讲页面",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [
+      {
+        "topic": "人工智能",
+        "quote": "It is focused on deepening and expanding talent investments, leveraging expertise in technology and artificial intelligence, maximizing regional connections and communications, and advancing value-added analytics."
+      }
+    ],
+    "summary": "人工智能（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-11-29"
+  },
+  {
     "date": "2026-11-13",
     "speaker": "Susan Collins",
     "title": "Observations on Housing Market Challenges",
@@ -318,7 +372,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-11-12",
@@ -404,7 +458,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-11-10",
@@ -453,15 +507,26 @@
     "url": "https://www.stlouisfed.org/from-the-president/remarks/2026/your-fed-decentralized-by-design",
     "source": "St. Louis Fed",
     "kind": "正式演讲",
-    "stance": "未判定",
-    "summary": "已核对官方演讲/活动页面；政策倾向及核心原句等待逐篇提取。",
+    "stance": "未明确表态",
+    "summary": "通胀；支付（自动主题索引，点击原文核对）",
     "evidence": "",
-    "confidence": "仅活动链接核实",
-    "rateBp": "未提出",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "rateBp": "未明确提及",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "原文访问失败",
+    "reviewStatus": "自动提取",
     "reviewError": "The read operation timed out",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-28",
+    "points": [
+      {
+        "topic": "通胀",
+        "quote": "Research over time shows that countries have stronger economies and less inflation when they have central\nbanks that set monetary policy independent of political influence."
+      },
+      {
+        "topic": "支付",
+        "quote": "Those include: meeting banks’ currency needs by providing them with about 29 billion Federal Reserve notes a year; advancing a reliable and efficient payments system that moves about $5 trillion dollars every day; serving as the fiscal agent (or the banker) for the U.S."
+      }
+    ],
+    "reviewedAt": "2026-11-29"
   },
   {
     "date": "2026-10-30",
@@ -478,7 +543,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-10-28",
@@ -726,7 +791,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-10-01",
@@ -967,7 +1032,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-09-21",
@@ -984,7 +1049,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-29"
   },
   {
     "date": "2026-09-18",
@@ -1039,15 +1104,34 @@
     "url": "https://www.kansascityfed.org/speeches/the-strategic-imperative-of-instant-payments-for-community-banks/",
     "source": "Kansas City Fed",
     "kind": "正式演讲",
-    "stance": "未判定",
-    "summary": "已核对官方演讲/活动页面；政策倾向及核心原句等待逐篇提取。",
+    "stance": "未明确表态",
+    "summary": "通胀；就业/劳动力；经济增长；支付（自动主题索引，点击原文核对）",
     "evidence": "",
-    "confidence": "仅活动链接核实",
-    "rateBp": "未提出",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "rateBp": "未明确提及",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "原文访问失败",
+    "reviewStatus": "自动提取",
     "reviewError": "The read operation timed out",
-    "lastFailureUTC": "2026-11-28"
+    "lastFailureUTC": "2026-11-28",
+    "points": [
+      {
+        "topic": "通胀",
+        "quote": "In tightening policy, the FOMC was responding to inflation that has remained too high for too long."
+      },
+      {
+        "topic": "就业/劳动力",
+        "quote": "The labor market appears to be in balance."
+      },
+      {
+        "topic": "经济增长",
+        "quote": "Overall economic growth is solid, supported by continued consumer spending and strong business investment."
+      },
+      {
+        "topic": "支付",
+        "quote": "I will then turn to a topic important to everyone in this room: the payment system and the future of instant payments."
+      }
+    ],
+    "reviewedAt": "2026-11-29"
   },
   {
     "date": "2026-09-16",
