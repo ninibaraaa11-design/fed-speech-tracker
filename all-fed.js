@@ -29,7 +29,7 @@
     const enough=sample.length>=5 && sample.length/Math.max(people.length,1)>=.25;
     let view='证据不足，暂无法判断总体鹰鸽倾向';
     if(enough){
-      if(hawks>doves+2)view='已分类样本：偏鹰';
+      if(hawks>doves+2)view='已分类样本：方向偏鹰，幅度和节奏未定';
       else if(doves>hawks+2)view='已分类样本：偏鸽';
       else view='已分类样本：鹰鸽分歧／接近均衡';
     }
@@ -38,7 +38,7 @@
       ['偏鹰',hawks,'hawk'],['偏鸽',doves,'dove'],
       ['混合',mixed,'mixed'],['无明确分类',observed.size-sample.length,'unknown']
     ].map(x=>'<span class="fed-pill '+x[2]+'">'+x[0]+' '+x[1]+'</span>').join('');
-    $('all-fed-scope').textContent='2026-09-01起｜收录 '+all.length+' 项官方来源记录；已覆盖 '+observed.size+'/'+people.length+' 位预设跟踪对象；近45天有明确规则初判 '+sample.length+' 人。最近一条记录日期：'+(all[0]?.date||'暂无')+'。其余不计入偏鹰偏鸽。';
+    $('all-fed-scope').textContent='2026-09-01起｜收录 '+all.length+' 项来源记录；已覆盖 '+observed.size+'/'+people.length+' 位预设跟踪对象；近45天有明确方向 '+sample.length+' 人。最近一条记录日期：'+(all[0]?.date||'暂无')+'。其余不计入偏鹰偏鸽。';
   }
   function render(){
     summarize();
@@ -57,8 +57,9 @@
         +'<p class="fed-muted">'+escape(x.summary||'待提取核心观点')+'</p>'
         +(q?'<div class="fed-quotes">'+q+'</div>':'<p class="fed-muted">正文要点尚待核验，不以标题替代实际观点。</p>')
         +'<div class="fed-entry-foot"><span>利率幅度：'+escape(x.rateBp||'未核实')+'</span>'
-        +'<span>证据状态：'+escape(x.confidence||x.reviewStatus||'待核验')+'</span>'
-        +'<a href="'+escape(x.url)+'" target="_blank" rel="noopener noreferrer">官方原文 / 完整实录 ↗</a></div></article>'
+        +'<span>证据状态：'+escape(x.reviewStatus||x.confidence||'待核验')+'</span>'
+        +'<a href="'+escape(x.url)+'" target="_blank" rel="noopener noreferrer">原文 / 完整实录 ↗</a>'
+        +(x.relatedSources||[]).map(ref=>'<a href="'+escape(ref.url)+'" target="_blank" rel="noopener noreferrer">'+escape(ref.label)+' ↗</a>').join('')+'</div></article>'
     }).join('')||'<p class="fed-muted">当前筛选无匹配记录。自动回填范围可能存在缺漏，请通过来源链接核查。</p>';
     $('all-fed-shown').textContent=shown.length>180?'仅显示最新180条，可通过筛选缩小范围':'';
   }
