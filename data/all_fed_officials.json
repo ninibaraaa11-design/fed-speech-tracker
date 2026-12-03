@@ -33,18 +33,40 @@
     "reviewedAt": "2026-11-26"
   },
   {
+    "date": "2026-11-23",
+    "speaker": "John Williams",
+    "title": "The Economic Mixdown",
+    "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
+    "source": "New York Fed",
+    "kind": "正式演讲",
+    "stance": "未明确表态",
+    "summary": "强调通胀仍过高、供给端通胀风险偏上；原文未明确提出下一步的加息方向、会议或幅度。",
+    "rateBp": "未给出单次幅度",
+    "evidence": "强调通胀仍过高、供给端通胀风险偏上；原文未明确提出下一步的加息方向、会议或幅度。",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "强调通胀仍过高、供给端通胀风险偏上；原文未明确提出下一步的加息方向、会议或幅度。"
+      }
+    ],
+    "dateBasis": "美国当地日期",
+    "confidence": "已对照来源原文",
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
+  },
+  {
     "date": "2026-11-20",
     "speaker": "Lisa Cook",
     "title": "The U.S. Economy in Global Context",
     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
     "source": "Federal Reserve Board",
     "kind": "正式演讲",
-    "stance": "未明确表态",
-    "evidence": "",
+    "stance": "偏鹰",
+    "evidence": "解释为何在10月会议反对维持利率，主张当次加息；11月仍认为9月单次加息可能不足以改变通胀路径，未承诺12月投票。",
     "points": [
       {
-        "topic": "政策方向",
-        "quote": "In a late September speech, I expressed my support for the policy choice to raise rates because inflation had been too high for too long."
+        "topic": "政策要点",
+        "quote": "解释为何在10月会议反对维持利率，主张当次加息；11月仍认为9月单次加息可能不足以改变通胀路径，未承诺12月投票。"
       },
       {
         "topic": "通胀",
@@ -63,11 +85,11 @@
         "quote": "This technology could bring a productivity boom unparalleled in generations. 2 At the same time, I worry deeply about our shared risks resulting from the technology, such as the specter of a painful labor market transition or cyber and financial-stability risks."
       }
     ],
-    "summary": "政策方向；通胀；就业/劳动力；经济增长；生产率（自动主题索引，点击原文核对）",
-    "rateBp": "未核实",
-    "confidence": "纠正：历史引用、通胀观察或泛指利率不足以推断本人当前加降息倾向",
-    "reviewStatus": "自动提取",
-    "reviewedAt": "2026-11-24"
+    "summary": "解释为何在10月会议反对维持利率，主张当次加息；11月仍认为9月单次加息可能不足以改变通胀路径，未承诺12月投票。",
+    "rateBp": "+25bp（10月会议异议）",
+    "confidence": "已对照来源原文",
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-11-20",
@@ -415,15 +437,17 @@
     "source": "Federal Reserve Board",
     "kind": "正式演讲",
     "stance": "未明确表态",
-    "summary": "通胀；就业/劳动力；经济增长；生产率（自动主题索引，点击原文核对）",
-    "evidence": "",
-    "rateBp": "未明确提及",
-    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "summary": "支持10月维持利率以观察9月加息影响；通胀仍是优先事项，后续根据数据、前景和风险决定，未预设路径。",
+    "evidence": "支持10月维持利率以观察9月加息影响；通胀仍是优先事项，后续根据数据、前景和风险决定，未预设路径。",
+    "rateBp": "10月支持维持；未给出下一次幅度",
+    "confidence": "已对照来源原文",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "自动提取",
-    "lastFailureUTC": "2026-11-24",
-    "reviewError": "Source domain not official",
+    "reviewStatus": "原文核验",
     "points": [
+      {
+        "topic": "政策要点",
+        "quote": "支持10月维持利率以观察9月加息影响；通胀仍是优先事项，后续根据数据、前景和风险决定，未预设路径。"
+      },
       {
         "topic": "通胀",
         "quote": "We are experiencing rapid technological change and ongoing geopolitical tensions, while inflation pressures have persisted for longer than I had hoped and have shown recent signs of broadening."
@@ -441,7 +465,7 @@
         "quote": "Despite these challenges, increased investment in and use of artificial intelligence (AI), or super intelligence, are boosting economic growth and productivity and American families appear to be resilient."
       }
     ],
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-11-10",
@@ -450,15 +474,20 @@
     "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261110",
     "source": "Dallas Fed",
     "kind": "正式演讲",
-    "stance": "未判定",
-    "summary": "已核对官方演讲/活动页面；政策倾向及核心原句等待逐篇提取。",
-    "evidence": "",
-    "confidence": "仅活动链接核实",
-    "rateBp": "未提出",
+    "stance": "偏鹰",
+    "summary": "重申10月30日的政策路径：按当时前景，至少再加两次、每次25bp，然后暂停评估；具体节奏取决于经济和金融条件。不是进一步转鹰。",
+    "evidence": "重申10月30日的政策路径：按当时前景，至少再加两次、每次25bp，然后暂停评估；具体节奏取决于经济和金融条件。不是进一步转鹰。",
+    "confidence": "已对照来源原文",
+    "rateBp": "至少两次，每次+25bp",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "原文访问失败",
-    "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-02"
+    "reviewStatus": "原文核验",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "重申10月30日的政策路径：按当时前景，至少再加两次、每次25bp，然后暂停评估；具体节奏取决于经济和金融条件。不是进一步转鹰。"
+      }
+    ],
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-11-10",
@@ -467,19 +496,17 @@
     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
     "source": "Federal Reserve Board",
     "kind": "演讲",
-    "stance": "偏鹰（规则初判）",
-    "summary": "政策方向；通胀；就业/劳动力；生产率；人工智能（自动主题索引，点击原文核对）",
-    "evidence": "But inflation remains too high, so I will explain why I believe further tightening of monetary policy will be needed, sooner rather than later, to return inflation to a path that will reach 2 percent in the medium term.",
-    "rateBp": "未明确提及",
-    "confidence": "官方原文明确主张进一步紧缩；规则初判，非人工评级",
+    "stance": "偏鹰",
+    "summary": "基准倾向12月加息25bp；若10月核心CPI环比约0.3%或更高，应考虑50bp。美国劳工统计局随后公布的实际值为0.3%，符合当时描述的情景，但“考虑”不是投票承诺。",
+    "evidence": "基准倾向12月加息25bp；若10月核心CPI环比约0.3%或更高，应考虑50bp。美国劳工统计局随后公布的实际值为0.3%，符合当时描述的情景，但“考虑”不是投票承诺。",
+    "rateBp": "+25bp；条件性考虑+50bp（12月）",
+    "confidence": "已对照来源原文",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "自动提取",
-    "lastFailureUTC": "2026-11-24",
-    "reviewError": "Source domain not official",
+    "reviewStatus": "原文核验",
     "points": [
       {
-        "topic": "政策方向",
-        "quote": "But inflation remains too high, so I will explain why I believe further tightening of monetary policy will be needed, sooner rather than later, to return inflation to a path that will reach 2 percent in the medium term. More educated workers experience less job churn in general and, during downturns, face lower rates of job separations."
+        "topic": "政策要点",
+        "quote": "基准倾向12月加息25bp；若10月核心CPI环比约0.3%或更高，应考虑50bp。美国劳工统计局随后公布的实际值为0.3%，符合当时描述的情景，但“考虑”不是投票承诺。"
       },
       {
         "topic": "通胀",
@@ -498,7 +525,35 @@
         "quote": "Consumption growth was helped by a booming stock market, and investment by businesses continued to surge, especially in high-tech equipment associated with the artificial intelligence (AI) buildout."
       }
     ],
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-12-03",
+    "relatedSources": [
+      {
+        "label": "美国劳工统计局：10月CPI",
+        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "speaker": "Anna Paulson",
+    "title": "Economic Outlook",
+    "url": "https://www.philadelphiafed.org/the-economy/monetary-policy/261110-81st-annual-field-meeting-capstone-speech",
+    "source": "Philadelphia Fed",
+    "kind": "正式演讲",
+    "stance": "偏鹰",
+    "summary": "支持9月加息、10月暂停；暂停是调整节奏，不是改变方向。按当时条件，进一步渐进收紧合适。",
+    "rateBp": "未给出单次幅度",
+    "evidence": "支持9月加息、10月暂停；暂停是调整节奏，不是改变方向。按当时条件，进一步渐进收紧合适。",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "支持9月加息、10月暂停；暂停是调整节奏，不是改变方向。按当时条件，进一步渐进收紧合适。"
+      }
+    ],
+    "dateBasis": "美国当地日期",
+    "confidence": "已对照来源原文",
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-11-06",
@@ -535,15 +590,20 @@
     "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261030",
     "source": "Dallas Fed",
     "kind": "正式演讲",
-    "stance": "未判定",
-    "summary": "已核对官方演讲/活动页面；政策倾向及核心原句等待逐篇提取。",
-    "evidence": "",
-    "confidence": "仅活动链接核实",
-    "rateBp": "未提出",
+    "stance": "偏鹰",
+    "summary": "将此前累计至少50bp的判断细化为至少再加两次、每次25bp，然后暂停评估，未指定会议。",
+    "evidence": "将此前累计至少50bp的判断细化为至少再加两次、每次25bp，然后暂停评估，未指定会议。",
+    "confidence": "已对照来源原文",
+    "rateBp": "至少两次，每次+25bp",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "原文访问失败",
-    "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-02"
+    "reviewStatus": "原文核验",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "将此前累计至少50bp的判断细化为至少再加两次、每次25bp，然后暂停评估，未指定会议。"
+      }
+    ],
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-10-28",
@@ -561,6 +621,28 @@
     "reviewStatus": "PDF全文提取待支持",
     "lastFailureUTC": "2026-11-24",
     "reviewError": "Source domain not official"
+  },
+  {
+    "date": "2026-10-28",
+    "speaker": "Beth Hammack",
+    "title": "10月FOMC政策投票：哈马克与库克的加息异议",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "source": "Federal Reserve Board",
+    "kind": "FOMC投票",
+    "stance": "偏鹰",
+    "summary": "哈马克与库克反对当次维持利率，两人均主张当次加息25bp；属于10月实际投票，不代表12月承诺。",
+    "rateBp": "+25bp（10月会议异议）",
+    "evidence": "哈马克与库克反对当次维持利率，两人均主张当次加息25bp；属于10月实际投票，不代表12月承诺。",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "哈马克与库克反对当次维持利率，两人均主张当次加息25bp；属于10月实际投票，不代表12月承诺。"
+      }
+    ],
+    "dateBasis": "美国当地日期",
+    "confidence": "已对照来源原文",
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-10-14",
@@ -615,15 +697,18 @@
     "url": "https://www.clevelandfed.org/collections/speeches/sp-20261012-trimming-the-sails-communicating-my-reaction-function",
     "source": "Cleveland Fed",
     "kind": "正式演讲",
-    "stance": "未明确表态",
-    "summary": "通胀；就业/劳动力；利率；支付（自动主题索引，点击原文核对）",
-    "evidence": "",
-    "confidence": "纠正：历史引用、通胀观察或泛指利率不足以推断本人当前加降息倾向",
-    "rateBp": "未核实",
+    "stance": "偏鹰",
+    "summary": "认为当前经济与通胀前景需要限制性政策，倾向较频繁的小幅调整，未承诺具体幅度或会议。",
+    "evidence": "认为当前经济与通胀前景需要限制性政策，倾向较频繁的小幅调整，未承诺具体幅度或会议。",
+    "confidence": "已对照来源原文",
+    "rateBp": "未给出单次幅度",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "自动提取",
-    "reviewError": "Source domain not official",
+    "reviewStatus": "原文核验",
     "points": [
+      {
+        "topic": "政策要点",
+        "quote": "认为当前经济与通胀前景需要限制性政策，倾向较频繁的小幅调整，未承诺具体幅度或会议。"
+      },
       {
         "topic": "通胀",
         "quote": "Based on current conditions, forecasts, and risks to the inflation side of our mandate, I believe a restrictive policy stance will be needed for us to reach our destination in a timely fashion."
@@ -641,7 +726,7 @@
         "quote": "First, there’s leading a Reserve Bank of more than a thousand people who are doing the work needed to help keep the economy running, like providing payments services to commercial banks, acting as fiscal agent to the US government, and ensuring fit currency is always available for the public."
       }
     ],
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-10-09",
@@ -783,15 +868,20 @@
     "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261001",
     "source": "Dallas Fed",
     "kind": "正式演讲",
-    "stance": "未判定",
-    "summary": "已核对官方演讲/活动页面；政策倾向及核心原句等待逐篇提取。",
-    "evidence": "",
-    "confidence": "仅活动链接核实",
-    "rateBp": "未提出",
+    "stance": "偏鹰",
+    "summary": "认为在9月加息后，目标区间仍需累计提高至少50bp，使政策进入适度限制区间，未指定单次幅度或会议。",
+    "evidence": "认为在9月加息后，目标区间仍需累计提高至少50bp，使政策进入适度限制区间，未指定单次幅度或会议。",
+    "confidence": "已对照来源原文",
+    "rateBp": "累计至少+50bp",
     "dateBasis": "美国当地日期",
-    "reviewStatus": "原文访问失败",
-    "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-02"
+    "reviewStatus": "原文核验",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "认为在9月加息后，目标区间仍需累计提高至少50bp，使政策进入适度限制区间，未指定单次幅度或会议。"
+      }
+    ],
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-10-01",
@@ -814,6 +904,28 @@
     ],
     "reviewStatus": "自动提取",
     "reviewedAt": "2026-11-24"
+  },
+  {
+    "date": "2026-09-30",
+    "speaker": "Neel Kashkari",
+    "title": "C. Peter McColough Series on International Economics with Neel Kashkari",
+    "url": "https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-neel-kashkari",
+    "source": "Council on Foreign Relations（主办方逐字稿）",
+    "kind": "问答",
+    "stance": "偏鹰（9月个人预测）",
+    "summary": "披露9月个人点阵图：已实施的9月加息之外，2026年还预计一次、2027年预计一次。属于当时的预测，不是承诺。",
+    "rateBp": "该段未给出单次幅度",
+    "evidence": "披露9月个人点阵图：已实施的9月加息之外，2026年还预计一次、2027年预计一次。属于当时的预测，不是承诺。",
+    "points": [
+      {
+        "topic": "政策要点",
+        "quote": "披露9月个人点阵图：已实施的9月加息之外，2026年还预计一次、2027年预计一次。属于当时的预测，不是承诺。"
+      }
+    ],
+    "dateBasis": "美国当地日期",
+    "confidence": "已对照来源原文",
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-09-30",
@@ -872,13 +984,17 @@
     "url": "https://www.federalreserve.gov/newsevents/speech/barr20260929a.htm",
     "source": "Federal Reserve Board",
     "kind": "正式演讲",
-    "stance": "未明确表态",
-    "summary": "通胀；就业/劳动力；经济增长；生产率（自动主题索引，点击原文核对）",
-    "evidence": "",
-    "rateBp": "未明确提及",
-    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "stance": "偏鹰（有条件）",
+    "summary": "基准情景下，可能仍需进一步调整政策以使通胀及时回到2%；方向倾向进一步收紧，但未承诺具体会议或幅度。",
+    "evidence": "基准情景下，可能仍需进一步调整政策以使通胀及时回到2%；方向倾向进一步收紧，但未承诺具体会议或幅度。",
+    "rateBp": "未给出单次幅度",
+    "confidence": "已对照来源原文",
     "dateBasis": "美国当地日期",
     "points": [
+      {
+        "topic": "政策要点",
+        "quote": "基准情景下，可能仍需进一步调整政策以使通胀及时回到2%；方向倾向进一步收紧，但未承诺具体会议或幅度。"
+      },
       {
         "topic": "通胀",
         "quote": "Inflation Inflation, which has been a problem for consumers and businesses, has run above the Federal Open Market Committee's (FOMC) 2 percent target for five and a half years."
@@ -896,8 +1012,8 @@
         "quote": "AI and the Implications for Labor Productivity A key question for monetary policy, both in the near term and for years to come, will be the effect of AI on the productive capacity of the economy and the structure of the labor market."
       }
     ],
-    "reviewStatus": "自动提取",
-    "reviewedAt": "2026-11-24"
+    "reviewStatus": "原文核验",
+    "reviewedAt": "2026-12-03"
   },
   {
     "date": "2026-09-29",
