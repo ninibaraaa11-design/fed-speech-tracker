@@ -21,15 +21,15 @@
 @media(max-width:650px){.fed-all{padding:13px}.fed-list{grid-template-columns:1fr}.fed-controls input{min-width:100%}}
 </style></head><body><header><h1>美联储公开发言与政策变化研究看板</h1><p>Christopher J. Waller（沃勒） + Kevin Warsh（沃什）｜白底研究版｜数据截止 2026-11-23（美东日期）</p></header><main><section class="fed-all" id="all-fed-panel" aria-label="美联储全体官员政策发言">
 <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:baseline">
-<div><h2>美联储全体官员｜鹰鸽立场与最新发言</h2><p class="fed-muted">2026年9月起逐条追溯 · 理事会及12家地区联储 · 官方原文优先 · 低成本规则初判</p></div>
+<div><h2>美联储全体官员｜鹰鸽立场与最新发言</h2><p class="fed-muted">2026年9月起逐条追溯 · 理事会及12家地区联储 · 官方原文优先 · 规则初判与原文核验并列</p></div>
 <span class="fed-muted" id="all-fed-date"></span></div>
 <div class="fed-overall">
-<span class="fed-muted">当前鹰鸽倾向（最近一次发言／每位官员；不是FOMC正式投票结果）</span>
+<span class="fed-muted">当前鹰鸽倾向（近45天、每人最近一条明确表态；不是FOMC正式投票结果）</span>
 <strong id="all-fed-overall">正在加载官方发言记录…</strong>
 <div class="fed-pills" id="all-fed-counts"></div>
 <p class="fed-muted" id="all-fed-scope" style="margin:9px 0 0"></p>
 </div>
-<p class="fed-muted"><b>评级说明：</b>“偏鹰/偏鸽”仅在官方演讲出现明确政策句子时给出规则初判；含条件、否定或相互矛盾表述一律保留待审。没有政策观点的发言标记“未明确表态”，不代表该官员本人的长期立场。数据源覆盖率尚需持续完善，不能以样本缺口推断委员态度。</p>
+<p class="fed-muted"><b>评级说明：</b>“偏鹰/偏鸽”来自原文核验或规则初判；条件性判断保留条件，会议投票与个人预测分开标注。“原文访问失败”表示未取到正文，不等同于“未明确表态”。汇总反映已分类样本，不代表全体票委或下一次会议的投票结果。</p>
 <div class="fed-controls">
 <button class="fed-tab selected" data-fed-mode="all">全部发言</button><button class="fed-tab" data-fed-mode="hawk">偏鹰</button><button class="fed-tab" data-fed-mode="dove">偏鸽</button><button class="fed-tab" data-fed-mode="mixed">混合</button><button class="fed-tab" data-fed-mode="unknown">未明确表态</button>
 <select id="all-fed-person" aria-label="选择官员"><option value="all">全部官员</option></select>
