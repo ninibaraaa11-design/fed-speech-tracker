@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-11",
+    "speaker": "Lisa Cook",
+    "title": "Continuous Improvement in Financial Stability Analysis",
+    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "source": "Federal Reserve Board",
+    "kind": "正式演讲",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [
+      {
+        "topic": "经济增长",
+        "quote": "This is a time of dramatic change for our economy, when new technologies and possibilities are reshaping the financial system that supports business investment and economic growth."
+      },
+      {
+        "topic": "人工智能",
+        "quote": "For example, in our latest FSR, artificial intelligence (AI) was the top-cited risk mentioned by survey participants."
+      },
+      {
+        "topic": "金融稳定",
+        "quote": "The early training and education I received in this city as a stock analyst at a major investment bank and as a dissertation fellow at the Federal Reserve Bank of New York has informed my work as a Fed governor and as chair of the Board's Committee on Financial Stability."
+      }
+    ],
+    "summary": "经济增长；人工智能；金融稳定（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-12-12"
+  },
+  {
     "date": "2026-11-25",
     "speaker": "Michelle Bowman",
     "title": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
@@ -394,7 +423,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-11"
+    "lastFailureUTC": "2026-12-12"
   },
   {
     "date": "2026-11-12",
@@ -1148,7 +1177,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-11"
+    "lastFailureUTC": "2026-12-12"
   },
   {
     "date": "2026-09-21",
@@ -1165,7 +1194,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-11"
+    "lastFailureUTC": "2026-12-12"
   },
   {
     "date": "2026-09-18",
