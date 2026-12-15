@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-15",
+    "speaker": "Michelle Bowman",
+    "title": "Introductory Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "source": "Federal Reserve Board",
+    "kind": "正式演讲",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [
+      {
+        "topic": "经济增长",
+        "quote": "This modernization work ensures that our supervisory and regulatory frameworks function effectively and efficiently, preserve financial stability and safety and soundness, and promote sustainable economic growth."
+      },
+      {
+        "topic": "金融稳定",
+        "quote": "Good morning, good afternoon, and good evening to everyone joining us today. 1 Welcome and thank you for participating in this virtual outreach event on the Financial Stability Board's (FSB) consultation report on regulatory and supervisory modernization."
+      }
+    ],
+    "summary": "经济增长；金融稳定（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-12-15"
+  },
+  {
     "date": "2026-12-11",
     "speaker": "Lisa Cook",
     "title": "Continuous Improvement in Financial Stability Analysis",
@@ -423,7 +448,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-14"
+    "lastFailureUTC": "2026-12-15"
   },
   {
     "date": "2026-11-12",
@@ -1177,7 +1202,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-14"
+    "lastFailureUTC": "2026-12-15"
   },
   {
     "date": "2026-09-21",
@@ -1194,7 +1219,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-14"
+    "lastFailureUTC": "2026-12-15"
   },
   {
     "date": "2026-09-18",
