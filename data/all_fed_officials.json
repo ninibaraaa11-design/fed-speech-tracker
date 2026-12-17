@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-16",
+    "speaker": "Michelle Bowman",
+    "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "source": "Federal Reserve Board",
+    "kind": "正式演讲",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [
+      {
+        "topic": "通胀",
+        "quote": "Amid rapid technological change and ongoing geopolitical tensions, inflation pressures have persisted and have shown recent signs of broadening."
+      },
+      {
+        "topic": "就业/劳动力",
+        "quote": "This morning, I will share my outlook for the U.S. economy and monetary policy and provide a brief update on banking conditions. 1 Economic growth has gained momentum this year, and the labor market has improved."
+      },
+      {
+        "topic": "经济增长",
+        "quote": "This morning, I will share my outlook for the U.S. economy and monetary policy and provide a brief update on banking conditions. 1 Economic growth has gained momentum this year, and the labor market has improved."
+      },
+      {
+        "topic": "生产率",
+        "quote": "Although relatively stable, the labor market does not appear to be tight, as wage growth has slowed to a modest pace at or even below what would be expected given strong productivity gains."
+      }
+    ],
+    "summary": "通胀；就业/劳动力；经济增长；生产率（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-12-17"
+  },
+  {
     "date": "2026-12-15",
     "speaker": "Michelle Bowman",
     "title": "Introductory Remarks",
@@ -448,7 +481,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-16"
+    "lastFailureUTC": "2026-12-17"
   },
   {
     "date": "2026-11-12",
@@ -1202,7 +1235,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-16"
+    "lastFailureUTC": "2026-12-17"
   },
   {
     "date": "2026-09-21",
@@ -1219,7 +1252,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-16"
+    "lastFailureUTC": "2026-12-17"
   },
   {
     "date": "2026-09-18",
