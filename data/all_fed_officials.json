@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "speaker": "Michelle Bowman",
+    "title": "Opening Remarks",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+    "source": "Federal Reserve Board",
+    "kind": "正式演讲",
+    "stance": "未明确表态",
+    "evidence": "",
+    "points": [],
+    "summary": "未在正文中提取到可明确分类的政策句子（自动主题索引，点击原文核对）",
+    "rateBp": "未明确提及",
+    "confidence": "官方网页正文+关键词规则初判；非人工政策评级",
+    "reviewStatus": "自动提取",
+    "reviewedAt": "2026-12-19"
+  },
+  {
     "date": "2026-12-16",
     "speaker": "Michelle Bowman",
     "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -481,7 +497,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-18"
+    "lastFailureUTC": "2026-12-19"
   },
   {
     "date": "2026-11-12",
@@ -1235,7 +1251,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-18"
+    "lastFailureUTC": "2026-12-19"
   },
   {
     "date": "2026-09-21",
@@ -1252,7 +1268,7 @@
     "dateBasis": "美国当地日期",
     "reviewStatus": "原文访问失败",
     "reviewError": "article not found",
-    "lastFailureUTC": "2026-12-18"
+    "lastFailureUTC": "2026-12-19"
   },
   {
     "date": "2026-09-18",
